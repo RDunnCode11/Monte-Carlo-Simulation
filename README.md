@@ -29,7 +29,7 @@ Improved user input handling to make the simulator easier to use and more reliab
 - Handles conversion errors using exception handling (`try` and `catch`).
 - Detects numbers outside the supported integer range.
 
-### Version 1.3 — Progress Bar <sup>Planned</sup>
+### Version 1.2 — Progress Bar <sup>Planned</sup>
 
 Introduce a visual progress indicator to improve the user experience when running larger simulations.
 
