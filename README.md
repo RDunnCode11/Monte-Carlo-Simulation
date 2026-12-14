@@ -33,6 +33,8 @@ Improved user input handling to make the simulator easier to use and more reliab
 
 Introduce a visual progress indicator to improve the user experience when running larger simulations.
 
+**1.1 Will begin development on Friday, December 18th due to finals week**
+
 **Planned Features:**
 - Implement a console-based loading/progress bar.
 - Calculate simulation completion percentage.
